@@ -1,7 +1,16 @@
 {
-  "generated_at": "2026-11-27T17:43:37+00:00",
+  "generated_at": "2026-11-28T16:29:12+00:00",
   "count": 40,
   "opportunities": [
+    {
+      "title": "FATE Foundation Youth Entrepreneurship Incubation Programme (YEIP) 2027",
+      "organization": "FATE Foundation",
+      "type": "Fellowship",
+      "location": "Remote / Varies",
+      "remote": true,
+      "apply_url": "https://soar.fatefoundation.org/programmes/6aedb985ea7a8d6074aeae32",
+      "posted": "Sat, 28 Nov 2026 14:44:18 +0000"
+    },
     {
       "title": "The Harry Frank Guggenheim African Fellow Awards 2027/2028 for African doctoral candidates (research grants of $10,000)",
       "organization": null,
@@ -28,6 +37,15 @@
       "remote": false,
       "apply_url": "https://forms.gle/WvoWmwY7xGQAVpfG8",
       "posted": "Fri, 27 Nov 2026 10:16:17 +0000"
+    },
+    {
+      "title": "People and Culture Intern",
+      "organization": "EHA Clinics",
+      "type": "Job",
+      "location": "Nigeria",
+      "remote": false,
+      "apply_url": "https://erp.eha.ng/jobs/detail/people-and-culture-intern-583",
+      "posted": "Fri, 27 Nov 2026 08:50:47 +0000"
     },
     {
       "title": "SAFETY & SECURITY OFFICER _ BORNO STATE",
@@ -237,6 +255,15 @@
       "posted": "Wed, 25 Nov 2026 08:56:21 +0000"
     },
     {
+      "title": "Dental Assistant - Lagos",
+      "organization": "EHA Clinics",
+      "type": "Job",
+      "location": "Nigeria",
+      "remote": false,
+      "apply_url": "https://erp.eha.ng/jobs/detail/dental-assistant-lagos-585",
+      "posted": "Tue, 24 Nov 2026 23:00:32 +0000"
+    },
+    {
       "title": "Program Director, Nigeria",
       "organization": "Prosper Global",
       "type": "Job",
@@ -318,15 +345,6 @@
       "posted": "Mon, 23 Nov 2026 13:21:05 +0000"
     },
     {
-      "title": "The Yale Council on African Studies Visiting African Scholars Fellowship 2027/2028 for African academics.",
-      "organization": "Yale Council on African Studies Visiting African Scholars",
-      "type": "Fellowship",
-      "location": "Remote / Varies",
-      "remote": true,
-      "apply_url": "https://africanstudies.org/jobs/visiting-african-scholars-fellowship-yale-council-on-african-studies/",
-      "posted": "Mon, 23 Nov 2026 04:46:00 +0000"
-    },
-    {
       "title": "Senior Project Officer- ILO",
       "organization": "Terre des hommes",
       "type": "Job",
@@ -343,24 +361,6 @@
       "remote": true,
       "apply_url": "https://jobs.smartrecruiters.com/SNV/744000162706282",
       "posted": "Fri, 20 Nov 2026 10:54:08 +0000"
-    },
-    {
-      "title": "Senior Manager Operations and Allocations",
-      "organization": "SNV",
-      "type": "Job",
-      "location": "Regional (incl. Nigeria)",
-      "remote": true,
-      "apply_url": "https://jobs.smartrecruiters.com/SNV/744000162704567",
-      "posted": "Fri, 20 Nov 2026 10:51:48 +0000"
-    },
-    {
-      "title": "Associate",
-      "organization": "SNV",
-      "type": "Job",
-      "location": "Regional (incl. Nigeria)",
-      "remote": true,
-      "apply_url": "https://jobs.smartrecruiters.com/SNV/744000162703925",
-      "posted": "Fri, 20 Nov 2026 10:47:04 +0000"
     }
   ]
 }
