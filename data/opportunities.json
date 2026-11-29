@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-11-28T16:29:12+00:00",
+  "generated_at": "2026-11-29T16:36:55+00:00",
   "count": 40,
   "opportunities": [
+    {
+      "title": "The Innocent Chukwuma Social Impact Chair and Fellowship (ICSICF) 2027 for young Nigerians.",
+      "organization": "Innocent Chukwuma Social Impact Chair and",
+      "type": "Fellowship",
+      "location": "Remote / Varies",
+      "remote": true,
+      "apply_url": "https://icsi.lbs.edu.ng/",
+      "posted": "Sun, 29 Nov 2026 11:19:38 +0000"
+    },
+    {
+      "title": "The Mono Fellowship Programme 2027 for early-career Nigerian professionals (Monthly stipend available)",
+      "organization": "Mono",
+      "type": "Fellowship",
+      "location": "Remote / Varies",
+      "remote": true,
+      "apply_url": "https://mono.co/fellowship",
+      "posted": "Sun, 29 Nov 2026 10:01:41 +0000"
+    },
     {
       "title": "FATE Foundation Youth Entrepreneurship Incubation Programme (YEIP) 2027",
       "organization": "FATE Foundation",
@@ -298,24 +316,6 @@
       "remote": false,
       "apply_url": "https://eipn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3003116",
       "posted": "Tue, 24 Nov 2026 00:00:00 +0000"
-    },
-    {
-      "title": "Yale Council on African Studies Visiting African Scholars Fellowship 2027-2028",
-      "organization": "Yale Council on African Studies",
-      "type": "Fellowship",
-      "location": "Remote / Varies",
-      "remote": true,
-      "apply_url": "https://apply.interfolio.com/197684",
-      "posted": "Mon, 23 Nov 2026 18:06:00 +0000"
-    },
-    {
-      "title": "The Tor Community Fellowship 2027 for human rights defenders, journalists, technologists, and researchers (500 USD monthly stipend)",
-      "organization": "Tor Community",
-      "type": "Fellowship",
-      "location": "Remote / Varies",
-      "remote": true,
-      "apply_url": "https://forum.torproject.org/t/call-for-applications-tor-community-fellowship/22490",
-      "posted": "Mon, 23 Nov 2026 16:04:45 +0000"
     },
     {
       "title": "Technical Advisor - Maternal and Newborn Health and Nutrition (MNHN)",
