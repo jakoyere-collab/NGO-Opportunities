@@ -1,7 +1,52 @@
 {
-  "generated_at": "2026-11-29T16:36:55+00:00",
+  "generated_at": "2026-11-30T20:37:37+00:00",
   "count": 40,
   "opportunities": [
+    {
+      "title": "Cell C Emerging Talent Programme 2027",
+      "organization": "Cell C Emerging Talent Programme",
+      "type": "Fellowship",
+      "location": "Remote / Varies",
+      "remote": true,
+      "apply_url": "https://cellc.simplify.hr/Vacancy/161245",
+      "posted": "Mon, 30 Nov 2026 12:27:52 +0000"
+    },
+    {
+      "title": "Innocent Chukwuma Social Impact (ICSI) Youth Fellowship Programme 2027-2028",
+      "organization": "ICSI Youth Fellowship Programme",
+      "type": "Fellowship",
+      "location": "Remote / Varies",
+      "remote": true,
+      "apply_url": "https://icsi.lbs.edu.ng/2027-icsi-youth-fellowship/",
+      "posted": "Mon, 30 Nov 2026 11:49:46 +0000"
+    },
+    {
+      "title": "Consultancy: Product and Supplier Landscape Analysis for an Integrated Child Survival Program in Northern Nigeria",
+      "organization": "Evidence Action",
+      "type": "Job",
+      "location": "Nigeria",
+      "remote": false,
+      "apply_url": "https://drive.google.com/file/d/1-5jL681WjTA_lgNTbTq6indjBzrxo6Il/view?usp=sharing",
+      "posted": "Mon, 30 Nov 2026 07:55:10 +0000"
+    },
+    {
+      "title": "Consultancy: In-Country Scoping for an Integrated Child Survival Program in Northern Nigeria",
+      "organization": "Evidence Action",
+      "type": "Job",
+      "location": "Nigeria",
+      "remote": false,
+      "apply_url": "https://drive.google.com/file/d/1AytHByuLjlRUTSQ5whVPnOCijneHEGaQ/view?usp=sharing",
+      "posted": "Mon, 30 Nov 2026 07:36:19 +0000"
+    },
+    {
+      "title": "The Jacobs Foundation CIFAR Research Fellowship 2028/2030 for early- and mid-career researchers (CHF 150’000 in funding)",
+      "organization": "Jacobs Foundation CIFAR Research",
+      "type": "Fellowship",
+      "location": "Remote / Varies",
+      "remote": true,
+      "apply_url": "https://jacobsfoundation.org/activity/jacobs-foundation-research-fellowship-program/",
+      "posted": "Mon, 30 Nov 2026 02:35:00 +0000"
+    },
     {
       "title": "The Innocent Chukwuma Social Impact Chair and Fellowship (ICSICF) 2027 for young Nigerians.",
       "organization": "Innocent Chukwuma Social Impact Chair and",
@@ -192,15 +237,6 @@
       "posted": "Wed, 25 Nov 2026 16:28:41 +0000"
     },
     {
-      "title": "Acumen Academy Green RISE East Africa Fellowship 2027 (Fully-funded)",
-      "organization": "Acumen Academy",
-      "type": "Fellowship",
-      "location": "Remote / Varies",
-      "remote": true,
-      "apply_url": "https://login.acumenacademy.org/app/module.php/core/loginuserpass?AuthState=_9223a961f8d560fd41b02ca943069adfa2bc86ef3c",
-      "posted": "Wed, 25 Nov 2026 16:19:32 +0000"
-    },
-    {
       "title": "Finance Officer",
       "organization": "INTERSOS",
       "type": "Job",
@@ -226,15 +262,6 @@
       "remote": false,
       "apply_url": "https://forms.gle/Z6ngbEi123oFVW2X9",
       "posted": "Wed, 25 Nov 2026 13:50:31 +0000"
-    },
-    {
-      "title": "African Union Development Agency Energize Africa Health Fellows Program 2027",
-      "organization": "African Union Development Agency",
-      "type": "Fellowship",
-      "location": "Remote / Varies",
-      "remote": true,
-      "apply_url": "https://e-recruitment.nepad.org:44310/sap/bc/webdynpro/sap/hrrcf_a_startpage_ext_cand",
-      "posted": "Wed, 25 Nov 2026 12:18:06 +0000"
     },
     {
       "title": "Global ICT Officer & SharePoint Administrator - position based in Budapest, Hungary",
@@ -291,15 +318,6 @@
       "posted": "Tue, 24 Nov 2026 18:13:05 +0000"
     },
     {
-      "title": "The AUDA-NEPAD Energize Africa Health Fellows Programme 2026/2027 for African professionals (All-inclusive gross annual remuneration of US$27,200)",
-      "organization": "AUDA-NEPAD Energize Africa Health",
-      "type": "Fellowship",
-      "location": "Remote / Varies",
-      "remote": true,
-      "apply_url": "https://www.nepad.org/work-with-us/careers/energize-africa-health-fellows-15-positions",
-      "posted": "Tue, 24 Nov 2026 15:42:20 +0000"
-    },
-    {
       "title": "Dental Therapist - Abuja",
       "organization": "EHA Clinics",
       "type": "Job",
@@ -343,24 +361,6 @@
       "remote": true,
       "apply_url": "https://ms.recruiting.mindkey-app.com/en-US/vacancy/19112026",
       "posted": "Mon, 23 Nov 2026 13:21:05 +0000"
-    },
-    {
-      "title": "Senior Project Officer- ILO",
-      "organization": "Terre des hommes",
-      "type": "Job",
-      "location": "Regional (incl. Nigeria)",
-      "remote": true,
-      "apply_url": "https://jobs.tdh.org/en-GB/jobs/8777804-senior-project-officer-ilo",
-      "posted": "Sat, 21 Nov 2026 15:41:54 +0100"
-    },
-    {
-      "title": "Senior Manager Impact and Intelligence",
-      "organization": "SNV",
-      "type": "Job",
-      "location": "Regional (incl. Nigeria)",
-      "remote": true,
-      "apply_url": "https://jobs.smartrecruiters.com/SNV/744000162706282",
-      "posted": "Fri, 20 Nov 2026 10:54:08 +0000"
     }
   ]
 }
