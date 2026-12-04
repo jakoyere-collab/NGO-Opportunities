@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-03T09:34:35+00:00",
+  "generated_at": "2026-12-04T08:48:24+00:00",
   "count": 40,
   "opportunities": [
+    {
+      "title": "Program Manager",
+      "organization": "INTERSOS",
+      "type": "Job",
+      "location": "Nigeria",
+      "remote": false,
+      "apply_url": "https://forms.gle/7k9K2VMsb2FZyktg7",
+      "posted": "Thu, 03 Dec 2026 16:00:50 +0000"
+    },
+    {
+      "title": "Laboratory Coordinator",
+      "organization": "EHA Clinics",
+      "type": "Job",
+      "location": "Nigeria",
+      "remote": false,
+      "apply_url": "https://erp.eha.ng/jobs/detail/laboratory-coordinator-972",
+      "posted": "Thu, 03 Dec 2026 07:30:07 +0000"
+    },
     {
       "title": "Pharmacist - Abuja",
       "organization": "EHA Clinics",
@@ -325,24 +343,6 @@
       "remote": false,
       "apply_url": "https://erp.eha.ng/jobs/detail/warehouse-asset-management-associate-1031",
       "posted": "Tue, 01 Dec 2026 06:50:11 +0000"
-    },
-    {
-      "title": "Senior Supply Chain Business Partner — eHealth Africa and Capital Works",
-      "organization": "EHA Clinics",
-      "type": "Job",
-      "location": "Nigeria",
-      "remote": false,
-      "apply_url": "https://erp.eha.ng/jobs/detail/senior-supply-chain-business-partner-ehealth-africa-and-capital-works-1032",
-      "posted": "Tue, 01 Dec 2026 06:49:59 +0000"
-    },
-    {
-      "title": "Supply Chain Business Partner",
-      "organization": "EHA Clinics",
-      "type": "Job",
-      "location": "Nigeria",
-      "remote": false,
-      "apply_url": "https://erp.eha.ng/jobs/detail/supply-chain-business-partner-1033",
-      "posted": "Tue, 01 Dec 2026 06:49:42 +0000"
     },
     {
       "title": "Cell C Emerging Talent Programme 2027",
