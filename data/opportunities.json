@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-06T16:42:07+00:00",
+  "generated_at": "2026-12-07T21:09:33+00:00",
   "count": 40,
   "opportunities": [
+    {
+      "title": "The OpenAI Foundation Fellowship 2027 for Artificial Intelligence (AI) Engineers (Two-year paid Fellowship )",
+      "organization": "OpenAI Foundation",
+      "type": "Fellowship",
+      "location": "Remote / Varies",
+      "remote": true,
+      "apply_url": "https://fellowship.sites.openaifoundation.org/apply",
+      "posted": "Mon, 07 Dec 2026 17:31:58 +0000"
+    },
+    {
+      "title": "Call for Applications: Claude Ake Visiting Chair 2027 (up to 30,000 SEK)",
+      "organization": "Claude Ake Visiting Chair",
+      "type": "Fellowship",
+      "location": "Remote / Varies",
+      "remote": true,
+      "apply_url": "https://web103.reachmee.com/ext/I021/1853/job?site=6&amp;lang=EN&amp;validator=07b093e960011a9eb62b5f2bed223264&amp;job_id=p89",
+      "posted": "Mon, 07 Dec 2026 08:06:10 +0000"
+    },
+    {
+      "title": "WIPO Young Experts Program (YEP) 2027 (Funded)",
+      "organization": "WIPO Young Experts Program",
+      "type": "Fellowship",
+      "location": "Remote / Varies",
+      "remote": true,
+      "apply_url": "https://wipo.taleo.net/careersection/wp_ext_yep/jobsearch.ftl?lang=en",
+      "posted": "Mon, 07 Dec 2026 05:35:17 +0000"
+    },
     {
       "title": "Qualcomm® Make in Africa Startup Mentorship Program 2027",
       "organization": "Qualcomm® Make in Africa Startup Mentorship Program",
@@ -334,33 +361,6 @@
       "remote": true,
       "apply_url": "https://www.unesco.org/en/countries",
       "posted": "Tue, 01 Dec 2026 14:47:42 +0000"
-    },
-    {
-      "title": "Jacobs CIFAR Research Fellowship Program 2027 (up to CHF 150,000)",
-      "organization": "Jacobs CIFAR Research Fellowship",
-      "type": "Fellowship",
-      "location": "Remote / Varies",
-      "remote": true,
-      "apply_url": "https://cifarportal.smapply.io/prog/2026_jacobs_cifar_research_fellowship_program/",
-      "posted": "Tue, 01 Dec 2026 12:55:12 +0000"
-    },
-    {
-      "title": "United Nations ECA Senior Fellowship Programme 2027",
-      "organization": null,
-      "type": "Fellowship",
-      "location": "Remote / Varies",
-      "remote": true,
-      "apply_url": "https://inspira.un.org/psp/PUNA1J/EMPLOYEE/HRMS/c/UN_CUSTOMIZATIONS.UN_JOB_DETAIL.GBL?Action=A&amp;UNAction=Apply&amp;JobOpeningId=289022&amp;languageCd=ENG",
-      "posted": "Tue, 01 Dec 2026 11:54:32 +0000"
-    },
-    {
-      "title": "Cell C Emerging Talent Programme 2027",
-      "organization": "Cell C Emerging Talent Programme",
-      "type": "Fellowship",
-      "location": "Remote / Varies",
-      "remote": true,
-      "apply_url": "https://cellc.simplify.hr/Vacancy/161245",
-      "posted": "Mon, 30 Nov 2026 12:27:52 +0000"
     }
   ]
 }
