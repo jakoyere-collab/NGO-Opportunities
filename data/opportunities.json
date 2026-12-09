@@ -1,7 +1,61 @@
 {
-  "generated_at": "2026-12-08T19:53:33+00:00",
+  "generated_at": "2026-12-09T22:54:38+00:00",
   "count": 40,
   "opportunities": [
+    {
+      "title": "Medical Doctor - Kano",
+      "organization": "EHA Clinics",
+      "type": "Job",
+      "location": "Nigeria",
+      "remote": false,
+      "apply_url": "https://erp.eha.ng/jobs/detail/medical-doctor-kano-570",
+      "posted": "Wed, 09 Dec 2026 14:38:07 +0000"
+    },
+    {
+      "title": "The University of Pretoria Postdoctoral Research Fellowship 2027  (R360,000 annually)",
+      "organization": "University of Pretoria Postdoctoral Research",
+      "type": "Fellowship",
+      "location": "Remote / Varies",
+      "remote": true,
+      "apply_url": "https://www.chr.up.ac.za/latest-news/4523-call-for-applications-postdoctoral-research-fellowship-2027",
+      "posted": "Wed, 09 Dec 2026 07:12:00 +0000"
+    },
+    {
+      "title": "Senior Supply Chain Business Partner — EHA Clinics and Group Governance",
+      "organization": "EHA Clinics",
+      "type": "Job",
+      "location": "Nigeria",
+      "remote": false,
+      "apply_url": "https://erp.eha.ng/jobs/detail/senior-supply-chain-business-partner-eha-clinics-and-group-governance-1028",
+      "posted": "Tue, 08 Dec 2026 16:58:44 +0000"
+    },
+    {
+      "title": "Supply Chain Business Partner — Clinical Procurement",
+      "organization": "EHA Clinics",
+      "type": "Job",
+      "location": "Nigeria",
+      "remote": false,
+      "apply_url": "https://erp.eha.ng/jobs/detail/supply-chain-business-partner-clinical-procurement-1029",
+      "posted": "Tue, 08 Dec 2026 16:58:21 +0000"
+    },
+    {
+      "title": "Senior Supply Chain Business Partner — eHealth Africa and Capital Works",
+      "organization": "EHA Clinics",
+      "type": "Job",
+      "location": "Nigeria",
+      "remote": false,
+      "apply_url": "https://erp.eha.ng/jobs/detail/senior-supply-chain-business-partner-ehealth-africa-and-capital-works-1032",
+      "posted": "Tue, 08 Dec 2026 16:58:00 +0000"
+    },
+    {
+      "title": "Supply Chain Business Partner",
+      "organization": "EHA Clinics",
+      "type": "Job",
+      "location": "Nigeria",
+      "remote": false,
+      "apply_url": "https://erp.eha.ng/jobs/detail/supply-chain-business-partner-1033",
+      "posted": "Tue, 08 Dec 2026 16:57:33 +0000"
+    },
     {
       "title": "CASE WORKER_BORNO STATE",
       "organization": "INTERSOS",
@@ -282,51 +336,6 @@
       "posted": "Wed, 02 Dec 2026 12:09:56 +0000"
     },
     {
-      "title": "WASH and Shelter Programme Development Manager Nigeria Maiduguri",
-      "organization": "Norwegian Refugee Council",
-      "type": "Job",
-      "location": "Nigeria",
-      "remote": false,
-      "apply_url": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22184",
-      "posted": "Wed, 02 Dec 2026 11:56:11 +0000"
-    },
-    {
-      "title": "Administration Officer",
-      "organization": "INTERSOS",
-      "type": "Job",
-      "location": "Nigeria",
-      "remote": false,
-      "apply_url": "https://forms.gle/m14EEcSaEw86gaPS7",
-      "posted": "Wed, 02 Dec 2026 11:55:21 +0000"
-    },
-    {
-      "title": "WASH Supervisor",
-      "organization": "INTERSOS",
-      "type": "Job",
-      "location": "Nigeria",
-      "remote": false,
-      "apply_url": "https://forms.gle/DRRUqTKV1t5SQYpp8",
-      "posted": "Wed, 02 Dec 2026 11:55:07 +0000"
-    },
-    {
-      "title": "WASH Activity Manager",
-      "organization": "INTERSOS",
-      "type": "Job",
-      "location": "Nigeria",
-      "remote": false,
-      "apply_url": "https://forms.gle/h4sFu8pGVGjRhe2NA",
-      "posted": "Wed, 02 Dec 2026 11:08:47 +0000"
-    },
-    {
-      "title": "Store Keeper",
-      "organization": "EHA Clinics",
-      "type": "Job",
-      "location": "Nigeria",
-      "remote": false,
-      "apply_url": "https://erp.eha.ng/jobs/detail/store-keeper-1034",
-      "posted": "Wed, 02 Dec 2026 09:39:14 +0000"
-    },
-    {
       "title": "SVRI-Kering Foundation Early Career Research Fellowships 2027 for early-career researchers.",
       "organization": "SVRI-Kering Foundation Early Career Research",
       "type": "Fellowship",
@@ -352,15 +361,6 @@
       "remote": true,
       "apply_url": "https://forms.office.com/Pages/ResponsePage.aspx?id=Uq5PHbM5-kuwswIpVrERlDWV631pOVBDowaF81Q3N5dUMDExRE1LOTk4QVA0SDEwMTg5Q0hTVVlLMCQlQCN0PWcu",
       "posted": "Tue, 01 Dec 2026 21:33:06 +0000"
-    },
-    {
-      "title": "The UNESCO-Equatorial Guinea Fellowship Programme 2027 for Young Women Scientists in Africa.",
-      "organization": "UNESCO-Equatorial Guinea",
-      "type": "Fellowship",
-      "location": "Remote / Varies",
-      "remote": true,
-      "apply_url": "https://www.unesco.org/en/countries",
-      "posted": "Tue, 01 Dec 2026 14:47:42 +0000"
     }
   ]
 }
