@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-12T00:57:47+00:00",
-  "count": 40,
+  "generated_at": "2026-12-12T23:29:58+00:00",
+  "count": 39,
   "opportunities": [
+    {
+      "title": "Content Development Associate (Fixed-Term)",
+      "organization": "One Acre Fund",
+      "type": "Job",
+      "location": "Regional (incl. Nigeria)",
+      "remote": true,
+      "apply_url": "https://grnh.se/01lbd4qi1us",
+      "posted": "Sat, 12 Dec 2026 22:52:13 +0000"
+    },
+    {
+      "title": "Nigeria Senior Field Director",
+      "organization": "One Acre Fund",
+      "type": "Job",
+      "location": "Nigeria",
+      "remote": false,
+      "apply_url": "https://grnh.se/5zut0w221us",
+      "posted": "Sat, 12 Dec 2026 22:18:59 +0000"
+    },
+    {
+      "title": "Medical Doctor - Kano",
+      "organization": "EHA Clinics",
+      "type": "Job",
+      "location": "Nigeria",
+      "remote": false,
+      "apply_url": "https://erp.eha.ng/jobs/detail/medical-doctor-kano-570",
+      "posted": "Sat, 12 Dec 2026 07:30:14 +0000"
+    },
     {
       "title": "Nigeria Talent Acquisition Associate (Fixed-Term)",
       "organization": "One Acre Fund",
@@ -282,33 +309,6 @@
       "posted": "Thu, 10 Dec 2026 00:00:00 +0000"
     },
     {
-      "title": "Local Government Area Coordinator - Rano and Kibiya",
-      "organization": "Nutrition International",
-      "type": "Job",
-      "location": "Nigeria",
-      "remote": false,
-      "apply_url": "https://apply.workable.com/j/B488D30DEA/apply",
-      "posted": "Thu, 10 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "title": "Local Government Area Coordinator - Rogo and Kiru",
-      "organization": "Nutrition International",
-      "type": "Job",
-      "location": "Nigeria",
-      "remote": false,
-      "apply_url": "https://apply.workable.com/j/01C719D29B/apply",
-      "posted": "Thu, 10 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "title": "Local Government Area Coordinator - Sumaila and Takai",
-      "organization": "Nutrition International",
-      "type": "Job",
-      "location": "Nigeria",
-      "remote": false,
-      "apply_url": "https://apply.workable.com/j/3933C16D21/apply",
-      "posted": "Thu, 10 Dec 2026 00:00:00 +0000"
-    },
-    {
       "title": "The University of Pretoria Postdoctoral Research Fellowship 2027  (R360,000 annually)",
       "organization": "University of Pretoria Postdoctoral Research",
       "type": "Fellowship",
@@ -352,15 +352,6 @@
       "remote": true,
       "apply_url": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=ibrpmKHhOE6QB4vavCXeHdcWVpJZnFFJlmnjqlEAI8JUNTZJS0pCOFMyUDhKU1VJQlhOT1FLNVNLRC4u&amp;route=shorturl",
       "posted": "Fri, 04 Dec 2026 12:18:14 +0000"
-    },
-    {
-      "title": "World Press Institute Fellowship Program 2027 for Journalists worldwide (Fully Funded to the United States)",
-      "organization": "World Press Institute",
-      "type": "Fellowship",
-      "location": "Remote / Varies",
-      "remote": true,
-      "apply_url": "https://worldpressinstitute.org/fellowships/",
-      "posted": "Wed, 02 Dec 2026 19:07:11 +0000"
     }
   ]
 }
