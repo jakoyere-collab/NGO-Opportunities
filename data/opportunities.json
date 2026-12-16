@@ -1,7 +1,79 @@
 {
-  "generated_at": "2026-12-15T04:13:32+00:00",
+  "generated_at": "2026-12-16T03:19:24+00:00",
   "count": 38,
   "opportunities": [
+    {
+      "title": "Mental Health and Psychosocial Support (MHPSS) Specialist(Roving)_Borno State",
+      "organization": "INTERSOS",
+      "type": "Job",
+      "location": "Nigeria",
+      "remote": false,
+      "apply_url": "https://forms.gle/fhjMQrYYKbs6VdLLA",
+      "posted": "Tue, 15 Dec 2026 16:08:15 +0000"
+    },
+    {
+      "title": "Support Services Coordinator - Egypt",
+      "organization": "Terre des hommes",
+      "type": "Job",
+      "location": "Regional (incl. Nigeria)",
+      "remote": true,
+      "apply_url": "https://jobs.tdh.org/en-GB/jobs/8888834-support-services-coordinator-egypt",
+      "posted": "Tue, 15 Dec 2026 13:11:34 +0100"
+    },
+    {
+      "title": "Grants Management Officer - Fixed Term 4 months",
+      "organization": "Terre des hommes",
+      "type": "Job",
+      "location": "Regional (incl. Nigeria)",
+      "remote": true,
+      "apply_url": "https://jobs.tdh.org/en-GB/jobs/8888656-grants-management-officer-fixed-term-4-months",
+      "posted": "Tue, 15 Dec 2026 12:48:43 +0100"
+    },
+    {
+      "title": "Pharmacist- Kano",
+      "organization": "EHA Clinics",
+      "type": "Job",
+      "location": "Nigeria",
+      "remote": false,
+      "apply_url": "https://erp.eha.ng/jobs/detail/pharmacist-kano-602",
+      "posted": "Tue, 15 Dec 2026 07:08:51 +0000"
+    },
+    {
+      "title": "Pharmacist - Abuja",
+      "organization": "EHA Clinics",
+      "type": "Job",
+      "location": "Nigeria",
+      "remote": false,
+      "apply_url": "https://erp.eha.ng/jobs/detail/pharmacist-abuja-546",
+      "posted": "Tue, 15 Dec 2026 07:04:32 +0000"
+    },
+    {
+      "title": "Medical Doctor - Abuja",
+      "organization": "EHA Clinics",
+      "type": "Job",
+      "location": "Nigeria",
+      "remote": false,
+      "apply_url": "https://erp.eha.ng/jobs/detail/medical-doctor-abuja-549",
+      "posted": "Tue, 15 Dec 2026 06:04:55 +0000"
+    },
+    {
+      "title": "Program Manager II, Multi-Country Agricultural Production and Resilience Program",
+      "organization": "Catholic Relief Services (CRS)",
+      "type": "Job",
+      "location": "Regional (incl. Nigeria)",
+      "remote": true,
+      "apply_url": "https://eipn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3003195",
+      "posted": "Tue, 15 Dec 2026 00:00:00 +0000"
+    },
+    {
+      "title": "Program Manager II, MEAL, Multi-Country Agricultural Production and Resilience Program",
+      "organization": "Catholic Relief Services (CRS)",
+      "type": "Job",
+      "location": "Regional (incl. Nigeria)",
+      "remote": true,
+      "apply_url": "https://eipn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3003196",
+      "posted": "Tue, 15 Dec 2026 00:00:00 +0000"
+    },
     {
       "title": "PSS/Case management Team Leader_ Borno State",
       "organization": "INTERSOS",
@@ -228,51 +300,6 @@
       "posted": "Thu, 10 Dec 2026 22:08:12 +0000"
     },
     {
-      "title": "Legal Advisor",
-      "organization": "Terre des hommes",
-      "type": "Job",
-      "location": "Regional (incl. Nigeria)",
-      "remote": true,
-      "apply_url": "https://jobs.tdh.org/en-GB/jobs/8868919-legal-advisor",
-      "posted": "Thu, 10 Dec 2026 16:57:32 +0100"
-    },
-    {
-      "title": "Safety and Security Assistant",
-      "organization": "INTERSOS",
-      "type": "Job",
-      "location": "Nigeria",
-      "remote": false,
-      "apply_url": "https://forms.gle/fxYJetwnaVNsSK888",
-      "posted": "Thu, 10 Dec 2026 11:08:21 +0000"
-    },
-    {
-      "title": "PROTECTION MONITOR",
-      "organization": "INTERSOS",
-      "type": "Job",
-      "location": "Nigeria",
-      "remote": false,
-      "apply_url": "https://forms.gle/fpGYFvZLm4tVktvH7",
-      "posted": "Thu, 10 Dec 2026 10:19:55 +0000"
-    },
-    {
-      "title": "Field Assistant (GFA) - Damasak",
-      "organization": "INTERSOS",
-      "type": "Job",
-      "location": "Nigeria",
-      "remote": false,
-      "apply_url": "https://forms.gle/gfsH8Yd7KeBrxYhX9",
-      "posted": "Thu, 10 Dec 2026 09:38:08 +0000"
-    },
-    {
-      "title": "Security Assistant - Damasak, Mobar LGA",
-      "organization": "INTERSOS",
-      "type": "Job",
-      "location": "Nigeria",
-      "remote": false,
-      "apply_url": "https://forms.gle/Rgi8unJZxjzsWi7UA",
-      "posted": "Thu, 10 Dec 2026 09:20:43 +0000"
-    },
-    {
       "title": "The TWAS-FAPESP Postdoctoral Fellowship Programme 2027 for Developing Countries",
       "organization": "TWAS-FAPESP Postdoctoral",
       "type": "Fellowship",
@@ -280,33 +307,6 @@
       "remote": true,
       "apply_url": "http://www.fapesp.br/bolsas/pd",
       "posted": "Thu, 10 Dec 2026 05:33:00 +0000"
-    },
-    {
-      "title": "Local Government Area Coordinator - Ajingi and Albasu",
-      "organization": "Nutrition International",
-      "type": "Job",
-      "location": "Nigeria",
-      "remote": false,
-      "apply_url": "https://apply.workable.com/j/7687C5AB2A/apply",
-      "posted": "Thu, 10 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "title": "Local Government Area Coordinator - Bebeji and Kura",
-      "organization": "Nutrition International",
-      "type": "Job",
-      "location": "Nigeria",
-      "remote": false,
-      "apply_url": "https://apply.workable.com/j/91D3E6673B/apply",
-      "posted": "Thu, 10 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "title": "Local Government Area Coordinator - Bichi and Bagwai",
-      "organization": "Nutrition International",
-      "type": "Job",
-      "location": "Nigeria",
-      "remote": false,
-      "apply_url": "https://apply.workable.com/j/87079EA1A7/apply",
-      "posted": "Thu, 10 Dec 2026 00:00:00 +0000"
     },
     {
       "title": "The University of Pretoria Postdoctoral Research Fellowship 2027  (R360,000 annually)",
