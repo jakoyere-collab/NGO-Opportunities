@@ -1,7 +1,16 @@
 {
-  "generated_at": "2026-12-18T20:15:11+00:00",
-  "count": 38,
+  "generated_at": "2026-12-19T13:42:34+00:00",
+  "count": 37,
   "opportunities": [
+    {
+      "title": "Medical Doctor - Kano",
+      "organization": "EHA Clinics",
+      "type": "Job",
+      "location": "Nigeria",
+      "remote": false,
+      "apply_url": "https://erp.eha.ng/jobs/detail/medical-doctor-kano-570",
+      "posted": "Sat, 19 Dec 2026 04:30:07 +0000"
+    },
     {
       "title": "Psychosocial Support Caseworker",
       "organization": "Terre des hommes",
@@ -291,15 +300,6 @@
       "posted": "Sat, 12 Dec 2026 22:52:13 +0000"
     },
     {
-      "title": "Nigeria Senior Field Director",
-      "organization": "One Acre Fund",
-      "type": "Job",
-      "location": "Nigeria",
-      "remote": false,
-      "apply_url": "https://grnh.se/5zut0w221us",
-      "posted": "Sat, 12 Dec 2026 22:18:59 +0000"
-    },
-    {
       "title": "The Acumen Green RISE Africa (Resilient Impact through Sustainable Entrepreneurship) Fellowship West Africa Fellowship 2027 for green Entrepreneurs (Fully Funded)",
       "organization": "Acumen Green RISE Africa (Resilient Impact through Sustainable Entrepreneurship)",
       "type": "Fellowship",
@@ -334,15 +334,6 @@
       "remote": true,
       "apply_url": "http://www.fapesp.br/bolsas/pd",
       "posted": "Thu, 10 Dec 2026 05:33:00 +0000"
-    },
-    {
-      "title": "The University of Pretoria Postdoctoral Research Fellowship 2027  (R360,000 annually)",
-      "organization": "University of Pretoria Postdoctoral Research",
-      "type": "Fellowship",
-      "location": "Remote / Varies",
-      "remote": true,
-      "apply_url": "https://www.chr.up.ac.za/latest-news/4523-call-for-applications-postdoctoral-research-fellowship-2027",
-      "posted": "Wed, 09 Dec 2026 07:12:00 +0000"
     }
   ]
 }
