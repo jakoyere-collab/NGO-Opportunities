@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T19:26:18+00:00",
-  "count": 37,
+  "generated_at": "2026-12-20T13:55:37+00:00",
+  "count": 36,
   "opportunities": [
     {
       "title": "Medical Doctor - Kano",
@@ -325,15 +325,6 @@
       "remote": true,
       "apply_url": "https://www.weelevateafrica.org/fellowship.html",
       "posted": "Fri, 11 Dec 2026 01:02:00 +0000"
-    },
-    {
-      "title": "The TWAS-FAPESP Postdoctoral Fellowship Programme 2027 for Developing Countries",
-      "organization": "TWAS-FAPESP Postdoctoral",
-      "type": "Fellowship",
-      "location": "Remote / Varies",
-      "remote": true,
-      "apply_url": "http://www.fapesp.br/bolsas/pd",
-      "posted": "Thu, 10 Dec 2026 05:33:00 +0000"
     }
   ]
 }
