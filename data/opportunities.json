@@ -1,7 +1,61 @@
 {
-  "generated_at": "2026-12-21T17:23:45+00:00",
-  "count": 33,
+  "generated_at": "2026-12-22T15:25:04+00:00",
+  "count": 34,
   "opportunities": [
+    {
+      "title": "Grants and Reporting Manager - Afghanistan",
+      "organization": "Terre des hommes",
+      "type": "Job",
+      "location": "Regional (incl. Nigeria)",
+      "remote": true,
+      "apply_url": "https://jobs.tdh.org/en-GB/jobs/8934782-grants-and-reporting-manager-afghanistan",
+      "posted": "Tue, 22 Dec 2026 13:18:13 +0100"
+    },
+    {
+      "title": "Chargé.e de développement JPO - Burundi",
+      "organization": "Terre des hommes",
+      "type": "Job",
+      "location": "Regional (incl. Nigeria)",
+      "remote": true,
+      "apply_url": "https://jobs.tdh.org/en-GB/jobs/8934425-charge-e-de-developpement-jpo-burundi",
+      "posted": "Tue, 22 Dec 2026 12:32:34 +0100"
+    },
+    {
+      "title": "Consultancy: Product and Supplier Landscape Analysis for an Integrated Child Survival Program in Northern Nigeria ( Deadline Extended)",
+      "organization": "Evidence Action",
+      "type": "Job",
+      "location": "Nigeria",
+      "remote": false,
+      "apply_url": "https://drive.google.com/file/d/1TTaimNeUCy26_93F02Weg41pd8MQmrOI/view?usp=sharing",
+      "posted": "Tue, 22 Dec 2026 10:18:15 +0000"
+    },
+    {
+      "title": "Client Experience Officer - Abuja",
+      "organization": "EHA Clinics",
+      "type": "Job",
+      "location": "Nigeria",
+      "remote": false,
+      "apply_url": "https://erp.eha.ng/jobs/detail/client-experience-officer-abuja-558",
+      "posted": "Tue, 22 Dec 2026 07:47:02 +0000"
+    },
+    {
+      "title": "Warehouse & Asset Management Lead",
+      "organization": "EHA Clinics",
+      "type": "Job",
+      "location": "Nigeria",
+      "remote": false,
+      "apply_url": "https://erp.eha.ng/jobs/detail/warehouse-asset-management-lead-1030",
+      "posted": "Tue, 22 Dec 2026 05:34:54 +0000"
+    },
+    {
+      "title": "Thriving Girls Fellowship Program 2027 ($5,000 grant)",
+      "organization": "AMPLIFY Girls Network",
+      "type": "Fellowship",
+      "location": "Remote / Varies",
+      "remote": true,
+      "apply_url": "https://www.amplifygirls.org/stories/call-for-applications-thriving-girls-fellowship-program",
+      "posted": "Mon, 21 Dec 2026 15:48:12 +0000"
+    },
     {
       "title": "Protection Coordinator - Nigeria",
       "organization": "INTERSOS",
@@ -253,51 +307,6 @@
       "remote": false,
       "apply_url": "https://www.solidarites.org/fr/depuis-1980/travailler-avec-nous/offres-emploi/deposer-votre-candidature/?jobId=PA3FK026203F3VBQB6G8N8NVU-118309&langCode=fr_FR",
       "posted": "Mon, 14 Dec 2026 15:36:30 +0000"
-    },
-    {
-      "title": "Community Outreach Worker_ Borno State",
-      "organization": "INTERSOS",
-      "type": "Job",
-      "location": "Nigeria",
-      "remote": false,
-      "apply_url": "https://forms.gle/c3LRKiDriDRGJ4Am7",
-      "posted": "Mon, 14 Dec 2026 15:24:36 +0000"
-    },
-    {
-      "title": "Coordinateur(trice) des Services Support BURUNDI",
-      "organization": "Terre des hommes",
-      "type": "Job",
-      "location": "Nigeria",
-      "remote": false,
-      "apply_url": "https://jobs.tdh.org/en-GB/jobs/8884420-coordinateur-trice-des-services-support-burundi",
-      "posted": "Mon, 14 Dec 2026 16:03:03 +0100"
-    },
-    {
-      "title": "Protection Information Management Officer _Borno State",
-      "organization": "INTERSOS",
-      "type": "Job",
-      "location": "Nigeria",
-      "remote": false,
-      "apply_url": "https://forms.gle/JNQHKy6RuhA8WYeV6",
-      "posted": "Mon, 14 Dec 2026 14:56:33 +0000"
-    },
-    {
-      "title": "Protection Monitors Team Leader_Borno State",
-      "organization": "INTERSOS",
-      "type": "Job",
-      "location": "Nigeria",
-      "remote": false,
-      "apply_url": "https://forms.gle/avWqznd4Jthin6NP9",
-      "posted": "Mon, 14 Dec 2026 11:37:25 +0000"
-    },
-    {
-      "title": "Social Worker_ Borno State",
-      "organization": "INTERSOS",
-      "type": "Job",
-      "location": "Nigeria",
-      "remote": false,
-      "apply_url": "https://forms.gle/24VpurrKCJFkZpMq8",
-      "posted": "Mon, 14 Dec 2026 07:49:54 +0000"
     }
   ]
 }
