@@ -1,7 +1,16 @@
 {
-  "generated_at": "2026-12-24T20:57:18+00:00",
-  "count": 34,
+  "generated_at": "2026-12-25T15:20:16+00:00",
+  "count": 35,
   "opportunities": [
+    {
+      "title": "Elevate Africa Fellowship 2027 for African Professionals",
+      "organization": "Elevate Africa Fellowship",
+      "type": "Fellowship",
+      "location": "Remote / Varies",
+      "remote": true,
+      "apply_url": "https://weelevateafrica.org/apply",
+      "posted": "Fri, 25 Dec 2026 03:26:46 +0000"
+    },
     {
       "title": "Grants Manager - Nigeria - M/F",
       "organization": "ALIMA",
@@ -210,87 +219,6 @@
       "posted": "Tue, 15 Dec 2026 16:08:15 +0000"
     },
     {
-      "title": "Support Services Coordinator - Egypt",
-      "organization": "Terre des hommes",
-      "type": "Job",
-      "location": "Regional (incl. Nigeria)",
-      "remote": true,
-      "apply_url": "https://jobs.tdh.org/en-GB/jobs/8888834-support-services-coordinator-egypt",
-      "posted": "Tue, 15 Dec 2026 13:11:34 +0100"
-    },
-    {
-      "title": "Global Head Programme Implementation Support",
-      "organization": "Christian Blind Mission",
-      "type": "Job",
-      "location": "Regional (incl. Nigeria)",
-      "remote": true,
-      "apply_url": "https://jobs.cbm.org/Global-Head-Programme-Implementation-Support-eng-f1129.html",
-      "posted": "Tue, 15 Dec 2026 11:56:43 +0000"
-    },
-    {
-      "title": "Grants Management Officer - Fixed Term 4 months",
-      "organization": "Terre des hommes",
-      "type": "Job",
-      "location": "Regional (incl. Nigeria)",
-      "remote": true,
-      "apply_url": "https://jobs.tdh.org/en-GB/jobs/8888656-grants-management-officer-fixed-term-4-months",
-      "posted": "Tue, 15 Dec 2026 12:48:43 +0100"
-    },
-    {
-      "title": "Finance coordinator (F/M) - Nigeria",
-      "organization": "Médecins du Monde",
-      "type": "Job",
-      "location": "Nigeria",
-      "remote": false,
-      "apply_url": "https://apply.workable.com/j/B0A864361C",
-      "posted": "Tue, 15 Dec 2026 11:12:20 +0000"
-    },
-    {
-      "title": "Pharmacist- Kano",
-      "organization": "EHA Clinics",
-      "type": "Job",
-      "location": "Nigeria",
-      "remote": false,
-      "apply_url": "https://erp.eha.ng/jobs/detail/pharmacist-kano-602",
-      "posted": "Tue, 15 Dec 2026 07:08:51 +0000"
-    },
-    {
-      "title": "Pharmacist - Abuja",
-      "organization": "EHA Clinics",
-      "type": "Job",
-      "location": "Nigeria",
-      "remote": false,
-      "apply_url": "https://erp.eha.ng/jobs/detail/pharmacist-abuja-546",
-      "posted": "Tue, 15 Dec 2026 07:04:32 +0000"
-    },
-    {
-      "title": "Medical Doctor - Abuja",
-      "organization": "EHA Clinics",
-      "type": "Job",
-      "location": "Nigeria",
-      "remote": false,
-      "apply_url": "https://erp.eha.ng/jobs/detail/medical-doctor-abuja-549",
-      "posted": "Tue, 15 Dec 2026 06:04:55 +0000"
-    },
-    {
-      "title": "Program Manager II, Multi-Country Agricultural Production and Resilience Program",
-      "organization": "Catholic Relief Services (CRS)",
-      "type": "Job",
-      "location": "Regional (incl. Nigeria)",
-      "remote": true,
-      "apply_url": "https://eipn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3003195",
-      "posted": "Tue, 15 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "title": "Program Manager II, MEAL, Multi-Country Agricultural Production and Resilience Program",
-      "organization": "Catholic Relief Services (CRS)",
-      "type": "Job",
-      "location": "Regional (incl. Nigeria)",
-      "remote": true,
-      "apply_url": "https://eipn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3003196",
-      "posted": "Tue, 15 Dec 2026 00:00:00 +0000"
-    },
-    {
       "title": "Expression of Interest for Research Associate Positions",
       "organization": "Precision Development (PxD)",
       "type": "Job",
@@ -309,6 +237,96 @@
       "apply_url": "https://precisiondev.bamboohr.com/careers/85",
       "posted": null,
       "first_seen": "Thu, 24 Dec 2026 20:57:18 +0000"
+    },
+    {
+      "title": "Expression of Interest for Field Officers and Senior Field Officers in Kenya",
+      "organization": "Precision Development (PxD)",
+      "type": "Job",
+      "location": "Regional (incl. Nigeria)",
+      "remote": true,
+      "apply_url": "https://precisiondev.bamboohr.com/careers/202",
+      "posted": null,
+      "first_seen": "Fri, 25 Dec 2026 15:20:16 +0000"
+    },
+    {
+      "title": "Country Director, Kenya",
+      "organization": "Precision Development (PxD)",
+      "type": "Job",
+      "location": "Regional (incl. Nigeria)",
+      "remote": true,
+      "apply_url": "https://precisiondev.bamboohr.com/careers/208",
+      "posted": null,
+      "first_seen": "Fri, 25 Dec 2026 15:20:16 +0000"
+    },
+    {
+      "title": "Program Manager - Weather Initiatives",
+      "organization": "Precision Development (PxD)",
+      "type": "Job",
+      "location": "Regional (incl. Nigeria)",
+      "remote": true,
+      "apply_url": "https://precisiondev.bamboohr.com/careers/212",
+      "posted": null,
+      "first_seen": "Fri, 25 Dec 2026 15:20:16 +0000"
+    },
+    {
+      "title": "Research Manager",
+      "organization": "Precision Development (PxD)",
+      "type": "Job",
+      "location": "Regional (incl. Nigeria)",
+      "remote": true,
+      "apply_url": "https://precisiondev.bamboohr.com/careers/214",
+      "posted": null,
+      "first_seen": "Fri, 25 Dec 2026 15:20:16 +0000"
+    },
+    {
+      "title": "Program Associate / Senior Program Associate – AI Benchmarking",
+      "organization": "Precision Development (PxD)",
+      "type": "Job",
+      "location": "Regional (incl. Nigeria)",
+      "remote": true,
+      "apply_url": "https://precisiondev.bamboohr.com/careers/215",
+      "posted": null,
+      "first_seen": "Fri, 25 Dec 2026 15:20:16 +0000"
+    },
+    {
+      "title": "Research Associate",
+      "organization": "Precision Development (PxD)",
+      "type": "Job",
+      "location": "Regional (incl. Nigeria)",
+      "remote": true,
+      "apply_url": "https://precisiondev.bamboohr.com/careers/217",
+      "posted": null,
+      "first_seen": "Fri, 25 Dec 2026 15:20:16 +0000"
+    },
+    {
+      "title": "Talent Roster - Technical Design Consultant – Proposal Design",
+      "organization": "IFDC",
+      "type": "Job",
+      "location": "Regional (incl. Nigeria)",
+      "remote": true,
+      "apply_url": "https://jobs.silkroad.com/IFDC/Careers/jobs/1596",
+      "posted": "",
+      "first_seen": "Fri, 25 Dec 2026 15:20:16 +0000"
+    },
+    {
+      "title": "Talent Roster - Subject Matter Expert – Proposal Design",
+      "organization": "IFDC",
+      "type": "Job",
+      "location": "Regional (incl. Nigeria)",
+      "remote": true,
+      "apply_url": "https://jobs.silkroad.com/IFDC/Careers/jobs/1597",
+      "posted": "",
+      "first_seen": "Fri, 25 Dec 2026 15:20:16 +0000"
+    },
+    {
+      "title": "Talent Roster - Program Director – Office of Programs",
+      "organization": "IFDC",
+      "type": "Job",
+      "location": "Regional (incl. Nigeria)",
+      "remote": true,
+      "apply_url": "https://jobs.silkroad.com/IFDC/Careers/jobs/1598",
+      "posted": "",
+      "first_seen": "Fri, 25 Dec 2026 15:20:16 +0000"
     }
   ]
 }
