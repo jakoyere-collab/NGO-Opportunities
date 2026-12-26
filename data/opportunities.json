@@ -1,7 +1,16 @@
 {
-  "generated_at": "2026-12-25T21:00:36+00:00",
+  "generated_at": "2026-12-26T14:36:37+00:00",
   "count": 35,
   "opportunities": [
+    {
+      "title": "The Public Health Emergency Preparedness, Response and Recovery (PHEPRR) Fellowship Program 2027 for public health professionals (Fully Funded)",
+      "organization": "Public Health Emergency Preparedness, Response and Recovery (PHEPRR)",
+      "type": "Fellowship",
+      "location": "Remote / Varies",
+      "remote": true,
+      "apply_url": "https://afenet.net/public-health-emergency-preparedness-response-and-recovery-pheprr-fellowship-program/",
+      "posted": "Sat, 26 Dec 2026 11:46:55 +0000"
+    },
     {
       "title": "Elevate Africa Fellowship 2027 for African Professionals",
       "organization": "Elevate Africa Fellowship",
@@ -174,51 +183,6 @@
       "posted": "Thu, 17 Dec 2026 07:23:47 +0000"
     },
     {
-      "title": "Human Resource Generalist Coordinator",
-      "organization": "EHA Clinics",
-      "type": "Job",
-      "location": "Nigeria",
-      "remote": false,
-      "apply_url": "https://erp.eha.ng/jobs/detail/human-resource-generalist-coordinator-1020",
-      "posted": "Wed, 16 Dec 2026 12:05:36 +0000"
-    },
-    {
-      "title": "Senior Officer, Client Acquisition & Retention -Lagos",
-      "organization": "EHA Clinics",
-      "type": "Job",
-      "location": "Nigeria",
-      "remote": false,
-      "apply_url": "https://erp.eha.ng/jobs/detail/senior-officer-client-acquisition-retention-lagos-654",
-      "posted": "Wed, 16 Dec 2026 12:00:08 +0000"
-    },
-    {
-      "title": "Practice & Quality Assurance Coordinator - Kano",
-      "organization": "EHA Clinics",
-      "type": "Job",
-      "location": "Nigeria",
-      "remote": false,
-      "apply_url": "https://erp.eha.ng/jobs/detail/practice-quality-assurance-coordinator-kano-1035",
-      "posted": "Wed, 16 Dec 2026 11:56:52 +0000"
-    },
-    {
-      "title": "Medical Doctor - Abuja",
-      "organization": "EHA Clinics",
-      "type": "Job",
-      "location": "Nigeria",
-      "remote": false,
-      "apply_url": "https://erp.eha.ng/jobs/detail/medical-doctor-abuja-549",
-      "posted": "Wed, 16 Dec 2026 09:59:01 +0000"
-    },
-    {
-      "title": "The CERI 2027 Advanced and Translational Training (ATT) Fellowship for early-career scientists (Fully Funded)",
-      "organization": "CERI 2027 Advanced and Translational Training (ATT)",
-      "type": "Fellowship",
-      "location": "Remote / Varies",
-      "remote": true,
-      "apply_url": "https://forms.gle/fWY2dA6xVJKjH6tWA",
-      "posted": "Wed, 16 Dec 2026 02:19:00 +0000"
-    },
-    {
       "title": "Expression of Interest for Research Associate Positions",
       "organization": "Precision Development (PxD)",
       "type": "Job",
@@ -327,6 +291,46 @@
       "apply_url": "https://jobs.silkroad.com/IFDC/Careers/jobs/1598",
       "posted": "",
       "first_seen": "Fri, 25 Dec 2026 15:20:16 +0000"
+    },
+    {
+      "title": "Talent Roster - Proposal Compliance Reviewer Consultant – European Union",
+      "organization": "IFDC",
+      "type": "Job",
+      "location": "Regional (incl. Nigeria)",
+      "remote": true,
+      "apply_url": "https://jobs.silkroad.com/IFDC/Careers/jobs/1599",
+      "posted": "",
+      "first_seen": "Sat, 26 Dec 2026 14:36:37 +0000"
+    },
+    {
+      "title": "Talent Roster - Proposal Development – Budget/Pricing Specialist Consultant",
+      "organization": "IFDC",
+      "type": "Job",
+      "location": "Regional (incl. Nigeria)",
+      "remote": true,
+      "apply_url": "https://jobs.silkroad.com/IFDC/Careers/jobs/1600",
+      "posted": "",
+      "first_seen": "Sat, 26 Dec 2026 14:36:37 +0000"
+    },
+    {
+      "title": "Talent Roster – Proposal Writer",
+      "organization": "IFDC",
+      "type": "Job",
+      "location": "Regional (incl. Nigeria)",
+      "remote": true,
+      "apply_url": "https://jobs.silkroad.com/IFDC/Careers/jobs/1635",
+      "posted": "",
+      "first_seen": "Sat, 26 Dec 2026 14:36:37 +0000"
+    },
+    {
+      "title": "Costing/ Budgeting consultant – Office of Business Development",
+      "organization": "IFDC",
+      "type": "Job",
+      "location": "Regional (incl. Nigeria)",
+      "remote": true,
+      "apply_url": "https://jobs.silkroad.com/IFDC/Careers/jobs/1654",
+      "posted": "",
+      "first_seen": "Sat, 26 Dec 2026 14:36:37 +0000"
     }
   ]
 }
