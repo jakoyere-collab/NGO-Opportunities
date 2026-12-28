@@ -1,7 +1,16 @@
 {
-  "generated_at": "2026-12-27T20:16:34+00:00",
-  "count": 33,
+  "generated_at": "2026-12-28T18:19:42+00:00",
+  "count": 34,
   "opportunities": [
+    {
+      "title": "Public Health Emergency Preparedness, Response and Recovery (PHEPRR) Fellowship Program 2027",
+      "organization": "African Field Epidemiology Network",
+      "type": "Fellowship",
+      "location": "Remote / Varies",
+      "remote": true,
+      "apply_url": "https://forms.gle/V8EAfwdkCzE49kkX8",
+      "posted": "Mon, 28 Dec 2026 15:58:04 +0000"
+    },
     {
       "title": "The Public Health Emergency Preparedness, Response and Recovery (PHEPRR) Fellowship Program 2027 for public health professionals (Fully Funded)",
       "organization": "Public Health Emergency Preparedness, Response and Recovery (PHEPRR)",
@@ -127,33 +136,6 @@
       "remote": false,
       "apply_url": "https://erp.eha.ng/jobs/detail/medical-doctor-kano-570",
       "posted": "Sat, 19 Dec 2026 04:30:07 +0000"
-    },
-    {
-      "title": "Psychosocial Support Caseworker",
-      "organization": "Terre des hommes",
-      "type": "Job",
-      "location": "Regional (incl. Nigeria)",
-      "remote": true,
-      "apply_url": "https://jobs.tdh.org/en-GB/jobs/8913302-psychosocial-support-caseworker",
-      "posted": "Fri, 18 Dec 2026 15:30:43 +0100"
-    },
-    {
-      "title": "Laboratory Coordinator",
-      "organization": "EHA Clinics",
-      "type": "Job",
-      "location": "Nigeria",
-      "remote": false,
-      "apply_url": "https://erp.eha.ng/jobs/detail/laboratory-coordinator-972",
-      "posted": "Fri, 18 Dec 2026 06:30:05 +0000"
-    },
-    {
-      "title": "Deputy Finance Manager RAPID",
-      "organization": "Catholic Relief Services (CRS)",
-      "type": "Job",
-      "location": "Regional (incl. Nigeria)",
-      "remote": true,
-      "apply_url": "https://eipn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3003010",
-      "posted": "Fri, 18 Dec 2026 00:00:00 +0000"
     },
     {
       "title": "Expression of Interest for Research Associate Positions",
@@ -314,6 +296,36 @@
       "apply_url": "https://jobs.silkroad.com/IFDC/Careers/jobs/1675",
       "posted": "",
       "first_seen": "Sun, 27 Dec 2026 14:58:33 +0000"
+    },
+    {
+      "title": "Accounting Opportunities, Global Finance (Junior Accountant to Senior Accountant)",
+      "organization": "IFDC",
+      "type": "Job",
+      "location": "Regional (incl. Nigeria)",
+      "remote": true,
+      "apply_url": "https://jobs.silkroad.com/IFDC/Careers/jobs/1677",
+      "posted": "",
+      "first_seen": "Mon, 28 Dec 2026 18:19:42 +0000"
+    },
+    {
+      "title": "Associate Director, Right-Fit Evidence Unit",
+      "organization": "Innovations for Poverty Action (IPA)",
+      "type": "Job",
+      "location": "Regional (incl. Nigeria)",
+      "remote": true,
+      "apply_url": "https://1.adp.com/g2qYiJQwf7M",
+      "posted": null,
+      "first_seen": "Mon, 28 Dec 2026 18:19:42 +0000"
+    },
+    {
+      "title": "Program Associate, Strategic Impact Evaluation and Learning",
+      "organization": "Innovations for Poverty Action (IPA)",
+      "type": "Job",
+      "location": "Regional (incl. Nigeria)",
+      "remote": true,
+      "apply_url": "https://1.adp.com/Pwm2QyWcSKS",
+      "posted": null,
+      "first_seen": "Mon, 28 Dec 2026 18:19:42 +0000"
     }
   ]
 }
