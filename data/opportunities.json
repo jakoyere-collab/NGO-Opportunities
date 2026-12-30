@@ -1,7 +1,16 @@
 {
-  "generated_at": "2026-12-29T16:05:33+00:00",
+  "generated_at": "2026-12-30T15:40:43+00:00",
   "count": 34,
   "opportunities": [
+    {
+      "title": "Senior Officer, Client Acquisition & Retention -Lagos",
+      "organization": "EHA Clinics",
+      "type": "Job",
+      "location": "Nigeria",
+      "remote": false,
+      "apply_url": "https://erp.eha.ng/jobs/detail/senior-officer-client-acquisition-retention-lagos-654",
+      "posted": "Tue, 29 Dec 2026 13:50:21 +0000"
+    },
     {
       "title": "Laboratory Coordinator",
       "organization": "EHA Clinics",
@@ -314,16 +323,6 @@
       "remote": true,
       "apply_url": "https://jobs.silkroad.com/IFDC/Careers/jobs/1677",
       "posted": "",
-      "first_seen": "Mon, 28 Dec 2026 18:19:42 +0000"
-    },
-    {
-      "title": "Associate Director, Right-Fit Evidence Unit",
-      "organization": "Innovations for Poverty Action (IPA)",
-      "type": "Job",
-      "location": "Regional (incl. Nigeria)",
-      "remote": true,
-      "apply_url": "https://1.adp.com/g2qYiJQwf7M",
-      "posted": null,
       "first_seen": "Mon, 28 Dec 2026 18:19:42 +0000"
     }
   ]
