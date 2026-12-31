@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-30T23:57:38+00:00",
+  "generated_at": "2026-12-31T15:53:38+00:00",
   "count": 37,
   "opportunities": [
+    {
+      "title": "Masakhane Research Foundation Principal Investigator (PI) Fellowship 2027 (up to $10,000)",
+      "organization": "Masakhane Research Foundation",
+      "type": "Fellowship",
+      "location": "Remote / Varies",
+      "remote": true,
+      "apply_url": "https://masakhane.submittable.com/submit",
+      "posted": "Thu, 31 Dec 2026 08:44:05 +0000"
+    },
+    {
+      "title": "Medical Doctor - Kano",
+      "organization": "EHA Clinics",
+      "type": "Job",
+      "location": "Nigeria",
+      "remote": false,
+      "apply_url": "https://erp.eha.ng/jobs/detail/medical-doctor-kano-570",
+      "posted": "Thu, 31 Dec 2026 06:30:06 +0000"
+    },
     {
       "title": "National Academy of Sciences Mentorship for Early-Career Women Working in Vaccinology 2027",
       "organization": "Mentorship for Early-Career Women Working in Vaccinology 2027",
@@ -145,42 +163,6 @@
       "remote": false,
       "apply_url": "https://erp.eha.ng/jobs/detail/warehouse-asset-management-lead-1030",
       "posted": "Tue, 22 Dec 2026 05:34:54 +0000"
-    },
-    {
-      "title": "Thriving Girls Fellowship Program 2027 ($5,000 grant)",
-      "organization": "AMPLIFY Girls Network",
-      "type": "Fellowship",
-      "location": "Remote / Varies",
-      "remote": true,
-      "apply_url": "https://www.amplifygirls.org/stories/call-for-applications-thriving-girls-fellowship-program",
-      "posted": "Mon, 21 Dec 2026 15:48:12 +0000"
-    },
-    {
-      "title": "Protection Coordinator - Nigeria",
-      "organization": "INTERSOS",
-      "type": "Job",
-      "location": "Nigeria",
-      "remote": false,
-      "apply_url": "https://www.intersos.org/en/field-eng/#intersosorg-vacancies/vacancy-details/6acd030a69153a8256aa5458/",
-      "posted": "Mon, 21 Dec 2026 12:38:59 +0000"
-    },
-    {
-      "title": "Internal Control Officer",
-      "organization": "INTERSOS",
-      "type": "Job",
-      "location": "Nigeria",
-      "remote": false,
-      "apply_url": "https://forms.gle/sh2ReBeWD82gTckZ7",
-      "posted": "Mon, 21 Dec 2026 11:49:52 +0000"
-    },
-    {
-      "title": "People & Culture Director",
-      "organization": "Terre des hommes",
-      "type": "Job",
-      "location": "Regional (incl. Nigeria)",
-      "remote": true,
-      "apply_url": "https://jobs.tdh.org/en-GB/jobs/8916797-people-culture-director",
-      "posted": "Mon, 21 Dec 2026 08:31:21 +0100"
     },
     {
       "title": "Expression of Interest for Research Associate Positions",
@@ -351,6 +333,26 @@
       "apply_url": "https://jobs.silkroad.com/IFDC/Careers/jobs/1677",
       "posted": "",
       "first_seen": "Mon, 28 Dec 2026 18:19:42 +0000"
+    },
+    {
+      "title": "Associate Director, Right-Fit Evidence Unit",
+      "organization": "Innovations for Poverty Action (IPA)",
+      "type": "Job",
+      "location": "Regional (incl. Nigeria)",
+      "remote": true,
+      "apply_url": "https://1.adp.com/g2qYiJQwf7M",
+      "posted": null,
+      "first_seen": "Thu, 31 Dec 2026 15:53:38 +0000"
+    },
+    {
+      "title": "Program Associate, Strategic Impact Evaluation and Learning",
+      "organization": "Innovations for Poverty Action (IPA)",
+      "type": "Job",
+      "location": "Regional (incl. Nigeria)",
+      "remote": true,
+      "apply_url": "https://1.adp.com/Pwm2QyWcSKS",
+      "posted": null,
+      "first_seen": "Thu, 31 Dec 2026 15:53:38 +0000"
     }
   ]
 }
