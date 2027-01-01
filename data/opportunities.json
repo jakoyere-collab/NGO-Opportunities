@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T21:39:48+00:00",
-  "count": 37,
+  "generated_at": "2027-01-01T16:12:46+00:00",
+  "count": 32,
   "opportunities": [
     {
       "title": "Masakhane Research Foundation Principal Investigator (PI) Fellowship 2027 (up to $10,000)",
@@ -109,60 +109,6 @@
       "remote": false,
       "apply_url": "https://alliance.alima.ngo/jobs/grants-manager-nigeria-m-f-595",
       "posted": "Thu, 24 Dec 2026 13:16:18 +0000"
-    },
-    {
-      "title": "Grants and Reporting Manager - Afghanistan",
-      "organization": "Terre des hommes",
-      "type": "Job",
-      "location": "Regional (incl. Nigeria)",
-      "remote": true,
-      "apply_url": "https://jobs.tdh.org/en-GB/jobs/8934782-grants-and-reporting-manager-afghanistan",
-      "posted": "Tue, 22 Dec 2026 13:18:13 +0100"
-    },
-    {
-      "title": "Chargé.e de développement JPO - Burundi",
-      "organization": "Terre des hommes",
-      "type": "Job",
-      "location": "Regional (incl. Nigeria)",
-      "remote": true,
-      "apply_url": "https://jobs.tdh.org/en-GB/jobs/8934425-charge-e-de-developpement-jpo-burundi",
-      "posted": "Tue, 22 Dec 2026 12:32:34 +0100"
-    },
-    {
-      "title": "Consultancy: Product and Supplier Landscape Analysis for an Integrated Child Survival Program in Northern Nigeria ( Deadline Extended)",
-      "organization": "Evidence Action",
-      "type": "Job",
-      "location": "Nigeria",
-      "remote": false,
-      "apply_url": "https://drive.google.com/file/d/1TTaimNeUCy26_93F02Weg41pd8MQmrOI/view?usp=sharing",
-      "posted": "Tue, 22 Dec 2026 10:18:15 +0000"
-    },
-    {
-      "title": "Client Experience Officer - Abuja",
-      "organization": "EHA Clinics",
-      "type": "Job",
-      "location": "Nigeria",
-      "remote": false,
-      "apply_url": "https://erp.eha.ng/jobs/detail/client-experience-officer-abuja-558",
-      "posted": "Tue, 22 Dec 2026 07:47:02 +0000"
-    },
-    {
-      "title": "Practice & Quality Assurance Coordinator - Kano",
-      "organization": "EHA Clinics",
-      "type": "Job",
-      "location": "Nigeria",
-      "remote": false,
-      "apply_url": "https://erp.eha.ng/jobs/detail/practice-quality-assurance-coordinator-kano-1035",
-      "posted": "Tue, 22 Dec 2026 07:11:31 +0000"
-    },
-    {
-      "title": "Warehouse & Asset Management Lead",
-      "organization": "EHA Clinics",
-      "type": "Job",
-      "location": "Nigeria",
-      "remote": false,
-      "apply_url": "https://erp.eha.ng/jobs/detail/warehouse-asset-management-lead-1030",
-      "posted": "Tue, 22 Dec 2026 05:34:54 +0000"
     },
     {
       "title": "Expression of Interest for Research Associate Positions",
@@ -353,6 +299,16 @@
       "apply_url": "https://1.adp.com/Pwm2QyWcSKS",
       "posted": null,
       "first_seen": "Thu, 31 Dec 2026 15:53:38 +0000"
+    },
+    {
+      "title": "Associate Research and Policy Manager",
+      "organization": "Innovations for Poverty Action (IPA)",
+      "type": "Job",
+      "location": "Nigeria",
+      "remote": false,
+      "apply_url": "https://1.adp.com/XcgGV43rxm3",
+      "posted": null,
+      "first_seen": "Fri, 01 Jan 2027 16:12:46 +0000"
     }
   ]
 }
